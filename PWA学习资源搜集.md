@@ -4,8 +4,6 @@
 
 [PWA官网（英文）](https://developers.google.com/web/progressive-web-apps/) 
 
-[SangKa翻译的 PWA实战：面向下一代的Progressive Web APP，部分公开](https://github.com/SangKa/PWA-Book-CN) 
-
 [offline 插件支持PWA](https://github.com/NekR/offline-plugin) 
 
 [offline 插件介绍](https://segmentfault.com/a/1190000010669126) 
