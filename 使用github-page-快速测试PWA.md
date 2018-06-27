@@ -1,4 +1,4 @@
-PWA 运行要求https环境，github page自带https，对于测试PWA十分方便，避免自己去搭服务器环境和https环境。下面看我们如何用github page 测试offline插件生成的PWA项目。
+PWA 运行要求https环境，github page自带https，对于测试PWA十分方便，避免自己去搭服务器环境和https环境。下面看我们如何用github page 测试offline插件生成的PWA项目。另外，注意一下这种方式这适用于测试哪种能完成生成静态文件访问的项目
 
 一、创建github page 
 
