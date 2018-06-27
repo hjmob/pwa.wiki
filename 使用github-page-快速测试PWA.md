@@ -19,7 +19,7 @@ PWA 运行要求https环境，github page自带https，对于测试PWA十分方�
 
 三、上传
 
-将步骤二生成的的dist中的文件，拷贝到我们的username.github.io ，注意，拷贝的是我们的dist目录里的文件，不包括dist目录，拷贝完后将push到我们的github ，就可以通过username.github.io进行访问测试PWA了。
+将步骤二生成的的dist中的文件，拷贝到我们的username.github.io ，注意，拷贝的是我们的dist目录里的文件，不包括dist目录，拷贝完后将push到我们的github ，就可以通过https://username.github.io进行访问测试PWA了。
 
 看个[示例](https://hjmobteam.github.io/)
 
